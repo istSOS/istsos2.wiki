@@ -7,7 +7,7 @@
 
 ## Ideas
 
-Post your ideas here or to the [istSOS mailing list](https://groups.google.com/g/istsos) if you want to discuss them. To edit you need to [​login](https://trac.osgeo.org/grass/login) with an [​OSGeo Userid](https://www.osgeo.org/community/getting-started-osgeo/osgeo_userid/).
+Post your ideas here or to the [istSOS mailing list](https://groups.google.com/g/istsos) if you want to discuss them.
 
 Include "istSOS" in the title of our idea to easily distinguish ideas and projects inside OSGeo.
 
