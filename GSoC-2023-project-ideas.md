@@ -39,4 +39,20 @@ As of today istSOS only manage numeric observations. This is a limitation whenev
 
 The link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2023.
 
+## Support basic Sensor Things Api (STA)
+As of today istSOS support SOS standard. 
+To extend its interoperability some of the basic APIs from STA could be implemented in a first prototype version that test new technologies that might be adopted in a new revised version of istSOS.
+
+* **Requirements**: Python and PostGIS
+* **Mentor**: Massimiliano Cannata
+* **Co-Mentor**: Daniele Strigaro
+* **Project length**: 175 or 350 (take your pick)
+* **Rating**: medium
+* **Expected Outcomes**: support of file type observations & associated documentation
+* **Test of Skill**: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
+    * **Test for the understanding of Github** (Version Control): Fork the [istSOS](https://github.com/istSOS/istsos2) Github repository and create a task list in the issues section of the repository.
+    * **Create a pull request** to the [istSOS](https://github.com/istSOS/istsos2) repository with your code.
+
+The link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2023.
+
 
