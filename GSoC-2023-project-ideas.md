@@ -24,7 +24,7 @@ Description here
 * Test of skills:
 * Other:
 
-## Support 'images & documents' as observation type
+## Support 'images & documents' as observation type in istSOS 
 As of today istSOS only manage numeric observations. This is a limitation whenever the observation is of file type, it might be an image, a report or any other file-like resource.
 
 * **Requirements**: Python and PostGIS
@@ -39,7 +39,7 @@ As of today istSOS only manage numeric observations. This is a limitation whenev
 
 The link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2023.
 
-## Support basic Sensor Things Api (STA)
+## Support basic Sensor Things Api (STA) in istSOS 
 As of today istSOS support SOS standard. 
 To extend its interoperability some of the basic APIs from STA could be implemented in a first prototype version that test new technologies that might be adopted in a new revised version of istSOS.
 
