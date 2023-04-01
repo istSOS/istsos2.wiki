@@ -55,4 +55,16 @@ To extend its interoperability some of the basic APIs from STA could be implemen
 
 The link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2023.
 
+##  Implement istSOS Web interface for sensor things apis
 
+As of today istSOS support only SOS API. The istsos dev roadmap includes the extension with the support of STA. With this in mind we want to implement a reactive web interface to support data management using the STA standard.
+
+* **Requirements**: JavaScript, reacet/vuejs
+* **Mentor**: Massimiliano Cannata
+* **Co-Mentor**: Daniele Strigaro
+* **Project length**: 175 or 350 (take your pick)
+* **Rating**: medium
+* **Expected Outcomes**: istSOS web interface for data display and editing
+* **Test of Skill**: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
+    * **Test for the understanding of Github** (Version Control): Fork the [istSOS](https://github.com/istSOS/istsos2) Github repository and create a task list in the issues section of the repository.
+    * **Create a pull request** to the [istSOS](https://github.com/istSOS/istsos2) repository with your code.
