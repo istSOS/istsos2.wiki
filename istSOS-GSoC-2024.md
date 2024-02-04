@@ -11,17 +11,16 @@ Post your ideas here or to the [istSOS mailing list](https://groups.google.com/g
 
 Include "istSOS" in the title of our idea to easily distinguish ideas and projects inside OSGeo.
 
-## istSOS support for STAC
+## istSOSμ support for STAC
 
 The STAC specification is a common language to describe geospatial information, so it can more easily be worked with, indexed, and discovered. With this work we plan to enable support of STAC for the istsSOS project so that managed time series can be better indexed and exploited.
 
-* Requirements: Python and PostGIS
-* Project length: 350 hours
-* Mentor: Massimiliano Cannata
-* Proposed by:
-* Rating: medium
-* Expected Outcomes: istSOS extension that expose managed data as STAC index
-* Test of skills: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
+* **Requirements**: Python and PostGIS
+* **Project** length: 350 hours
+* **Mentor**: Massimiliano Cannata
+* **Rating**: medium
+* **Expected Outcomes**: istSOS extension that expose managed data as STAC index
+* **Test of skills**: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
     * **Test for the understanding of Github** (Version Control): Fork the [istSOS](https://github.com/istSOS/istsos2) Github repository and create a task list in the issues section of the repository.
     * **Create a pull request** to the [istSOS](https://github.com/istSOS/istsos2) repository with your code.
 * Other:
@@ -29,6 +28,26 @@ The STAC specification is a common language to describe geospatial information, 
 n.b.: the link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2024.
 
 ----------------
+
+## istSOSμ Web User Interface
+
+istSOS has always been appreciated for its user interface that allows sensor network manager to interact with data and control data quality and network operations. This projects aims at refactoring old UI making use of modern technologies like react or vueJS enabling also real-time data control and updates.
+
+* **Requirements**: Javascript and react/vueJS
+* **Project** length: 350 hours
+* **Mentor**: Daniele Strigaro
+* **Rating**: medium
+* **Expected Outcomes**: istSOS web user interface
+* **Test of skills**: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
+    * **Test for the understanding of Github** (Version Control): Fork the [istSOS](https://github.com/istSOS/istsos2) Github repository and create a task list in the issues section of the repository.
+    * **Create a pull request** to the [istSOS](https://github.com/istSOS/istsos2) repository with your code.
+* Other:
+
+n.b.: the link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2024.
+
+----------------
+
+
 
 ## Example project XYZ 
 Improve istSOS in XYZ ... bla ... bla.. bla .....
