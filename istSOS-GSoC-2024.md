@@ -11,17 +11,19 @@ Post your ideas here or to the [istSOS mailing list](https://groups.google.com/g
 
 Include "istSOS" in the title of our idea to easily distinguish ideas and projects inside OSGeo.
 
-## Title of idea
+## istSOS support for STAC
 
-Description here
+The STAC specification is a common language to describe geospatial information, so it can more easily be worked with, indexed, and discovered. With this work we plan to enable support of STAC for the istsSOS project so that managed time series can be better indexed and exploited.
 
-* Requirements:
-* Project length: (175 or 350 hours)
-* Mentor:
+* Requirements: Python and PostGIS
+* Project length: 350 hours
+* Mentor: Massimiliano Cannata
 * Proposed by:
-* Rating: (low, medium, high)
-* Expected Outcomes:
-* Test of skills:
+* Rating: medium
+* Expected Outcomes: istSOS extension that expose managed data as STAC index
+* Test of skills: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
+    * **Test for the understanding of Github** (Version Control): Fork the [istSOS](https://github.com/istSOS/istsos2) Github repository and create a task list in the issues section of the repository.
+    * **Create a pull request** to the [istSOS](https://github.com/istSOS/istsos2) repository with your code.
 * Other:
 
 n.b.: the link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2024.
