@@ -47,6 +47,23 @@ n.b.: the link to the Github repository should be mentioned in the final Contrib
 
 ----------------
 
+## istSOSμ support for data array extension
+
+Extendo istSOS to support dataArray. In addition to formatting every observation entity as a JSON object, this extension allows to aggregate multiple Observation entities and reduce the request (e.g., POST) and response (e.g., GET) size. SensorThings mainly use dataArray in two scenarios: (1) get Observation entities in dataArray, and (2) create Observation entities with dataArray.
+
+* **Requirements**: Python and PostGIS
+* **Project** length: 350 hours
+* **Mentor**: Massimiliano Cannata
+* **Rating**: medium
+* **Expected Outcomes**: istSOS extension that enable dataArray
+* **Test of skills**: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
+    * **Test for the understanding of Github** (Version Control): Fork the [istSOS](https://github.com/istSOS/istsos2) Github repository and create a task list in the issues section of the repository.
+    * **Create a pull request** to the [istSOS](https://github.com/istSOS/istsos2) repository with your code.
+* Other:
+
+n.b.: the link to the Github repository should be mentioned in the final Contributor proposal for the Google Summer of Code 2024.
+
+----------------
 
 
 ## Example project XYZ 
