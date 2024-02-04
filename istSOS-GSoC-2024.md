@@ -65,18 +65,3 @@ n.b.: the link to the Github repository should be mentioned in the final Contrib
 
 ----------------
 
-
-## Example project XYZ 
-Improve istSOS in XYZ ... bla ... bla.. bla .....
-
-* **Requirements**: Python and PostGIS
-* **Mentor**: Massimiliano Cannata
-* **Co-Mentor**: Daniele Strigaro
-* **Project length**: 175 or 350 (take your pick)
-* **Rating**: medium
-* **Expected Outcomes**: support of XYZ
-* **Test of Skill**: Contributors interested in working on this project idea must successfully perform the following tasks in the Contributor application period.
-    * **Test for the understanding of Github** (Version Control): Fork the [istSOS](https://github.com/istSOS/istsos2) Github repository and create a task list in the issues section of the repository.
-    * **Create a pull request** to the [istSOS](https://github.com/istSOS/istsos2) repository with your code.
-
-----------------------
