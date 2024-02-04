@@ -31,9 +31,9 @@ n.b.: the link to the Github repository should be mentioned in the final Contrib
 
 ## istSOSμ Web User Interface
 
-istSOS has always been appreciated for its user interface that allows sensor network manager to interact with data and control data quality and network operations. This projects aims at refactoring old UI making use of modern technologies like react or vueJS enabling also real-time data control and updates.
+istSOS has always been appreciated for its user interface that allows sensor network manager to interact with data and control data quality and network operations. This projects aims at refactoring old UI making use of modern technologies like React or Vue.js enabling also real-time data control and updates.
 
-* **Requirements**: Javascript and react/vueJS
+* **Requirements**: Javascript and React/Vue.js
 * **Project** length: 350 hours
 * **Mentor**: Daniele Strigaro
 * **Rating**: medium
