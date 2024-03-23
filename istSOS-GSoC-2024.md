@@ -13,7 +13,7 @@ Include "istSOS" in the title of our idea to easily distinguish ideas and projec
 
 ## istSOSμ support for STAC
 
-The STAC specification is a common language to describe geospatial information, so it can more easily be worked with, indexed, and discovered. With this work we plan to enable support of STAC for the istsSOS project so that managed time series can be better indexed and exploited.
+The [STAC](https://stacspec.org/en) specification is a common language to describe geospatial information, so it can more easily be worked with, indexed, and discovered. With this work we plan to enable support of STAC for the istsSOS project so that managed time series can be better indexed and exploited.
 
 * **Requirements**: Python and PostGIS
 * **Project** length: 350 hours
